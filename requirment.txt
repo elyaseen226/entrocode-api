@@ -1,0 +1,6 @@
+Flask==2.3.6
+gunicorn==21.2.0
+python-dotenv==1.0.1
+passlib[bcrypt]==1.7.4
+pymongo==4.15.4
+python-jose==3.5.0
